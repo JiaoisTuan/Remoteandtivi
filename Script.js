@@ -1,0 +1,7 @@
+let remote=new Remote()
+let tivi =new Tivi()
+remote.turnOn(tivi)
+remote.changeChanel(tivi,8)
+remote.changeChanel(tivi,7)
+remote.ChangeVolume(tivi,100)
+remote.turnOff(tivi)
